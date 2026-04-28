@@ -2,7 +2,6 @@
 
 A machine learning pipeline for detecting botnet-infected hosts in network traffic using graph-based data mining. This project compares classical ML classifiers against a custom GraphSAGE model that leverages network communication topology for detection.
 
-**Course:** CPTS 434 — Neural Network Design and Application, Washington State University  
 **Author:** Puumaaya Tahiru
 
 ---
