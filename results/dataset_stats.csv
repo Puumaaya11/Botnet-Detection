@@ -1,0 +1,9 @@
+,0
+train_total_flows,150000
+train_botnet_flows,2021
+train_benign_flows,147979
+test_total_flows,100000
+test_botnet_flows,1092
+test_benign_flows,98908
+gnn_graph_nodes,607565
+gnn_graph_edges,697518
