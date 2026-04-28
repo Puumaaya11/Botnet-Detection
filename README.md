@@ -63,7 +63,6 @@ botnet_project/
 │   ├── dataset_stats.png
 │   └── ...
 ├── report/
-│   ├── midterm_report.tex       # IEEE LaTeX source
 │   └── FinalReport.pdf          # Compiled final report
 └── README.md
 ```
